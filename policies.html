@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviso de Privacidad | EMMAU Constructora</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/logo_final.png" type="image/png">
+    <!-- SEO & Open Graph -->
+    <meta name="description"
+        content="Aviso de Privacidad de EMMAU Constructora S.A. de C.V. Conoce cómo recabamos, usamos y protegemos tus datos personales y cómo ejercer tus derechos ARCO.">
+    <meta property="og:title" content="Aviso de Privacidad | EMMAU Constructora">
+    <meta property="og:description"
+        content="Aviso de Privacidad conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares.">
+    <meta property="og:image" content="assets/logo_final.png">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Outfit:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .page-header {
+            position: relative;
+            height: 45vh;
+            min-height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+            margin-top: 0;
+        }
+
+        .header-privacy {
+            background-image: url('assets/hero_new.jpg');
+        }
+
+        .page-title {
+            font-size: 3.2rem;
+            color: #fff;
+            position: relative;
+            z-index: 2;
+            margin-bottom: 0.5rem;
+        }
+
+        .breadcrumbs {
+            color: rgba(255, 255, 255, 0.7);
+            position: relative;
+            z-index: 2;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+        }
+
+        .crumb-sep {
+            margin: 0 10px;
+            color: var(--gold-primary);
+        }
+
+        .privacy-container {
+            max-width: 920px;
+            margin: 0 auto;
+        }
+
+        .privacy-card {
+            background: #ffffff;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            border-radius: 12px;
+            padding: 3.5rem;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+        }
+
+        .privacy-intro {
+            font-size: 1.05rem;
+            line-height: 1.85;
+            color: #444;
+            margin-bottom: 2.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .privacy-section {
+            margin-bottom: 2.5rem;
+        }
+
+        .privacy-section:last-of-type {
+            margin-bottom: 2rem;
+        }
+
+        .privacy-section h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.35rem;
+            color: #111;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--gold-primary, #d4af37);
+            display: inline-block;
+        }
+
+        .privacy-section h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #222;
+            margin: 1.25rem 0 0.75rem;
+        }
+
+        .privacy-section p {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: #444;
+            margin-bottom: 1rem;
+        }
+
+        .privacy-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 0.75rem 0 1.25rem;
+        }
+
+        .privacy-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.6rem;
+            line-height: 1.7;
+            color: #444;
+        }
+
+        .privacy-list li::before {
+            content: "•";
+            color: var(--gold-primary, #d4af37);
+            font-weight: bold;
+            position: absolute;
+            left: 0.25rem;
+            top: 0;
+        }
+
+        .privacy-contact-box {
+            background: #f9f8f4;
+            border-left: 4px solid var(--gold-primary, #d4af37);
+            padding: 1.25rem 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin-top: 1rem;
+        }
+
+        .privacy-contact-box p {
+            margin-bottom: 0.4rem;
+        }
+
+        .privacy-contact-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .privacy-consent-box {
+            margin-top: 2.5rem;
+            padding: 1.5rem 2rem;
+            background: #111;
+            color: #f5f5f5;
+            border-radius: 8px;
+            border-left: 4px solid var(--gold-primary, #d4af37);
+            font-size: 0.98rem;
+            line-height: 1.75;
+        }
+
+        .privacy-link {
+            color: var(--gold-primary, #b8941f);
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .page-title {
+                font-size: 2.2rem;
+            }
+
+            .privacy-card {
+                padding: 1.75rem 1.25rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <img src="assets/logo_final.png" alt="EMMAU Constructora" class="logo-img">
+            </a>
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">Nosotros</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Servicios</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Portafolio</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="nav-close" id="nav-close"><i class="fas fa-times"></i></div>
+            </nav>
+            <div class="nav-toggle" id="nav-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-header header-privacy" data-aos="fade-in">
+        <div class="hero-overlay"></div>
+        <div class="text-center">
+            <h1 class="page-title" data-aos="fade-up">Aviso de Privacidad</h1>
+            <div class="breadcrumbs" data-aos="fade-up" data-aos-delay="100">
+                <a href="index.html">Inicio</a> <span class="crumb-sep">/</span> <span>Aviso de Privacidad</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="section">
+        <div class="container privacy-container">
+            <article class="privacy-card" data-aos="fade-up">
+                <p class="privacy-intro">
+                    Este instrumento describe, de conformidad con la Ley Federal de Protección de Datos Personales en
+                    Posesión de los Particulares, los datos que la Persona Moral <strong>“EMMAU SOCIEDAD ANÓNIMA DE
+                        CAPITAL VARIABLE”</strong>, en adelante <strong>“EMMAU”</strong>, recopila del usuario al
+                    momento de utilizar su página web o establecer relaciones empresariales y comerciales con la misma
+                    por cualquier otro medio; de la misma forma se incluyen, conforme a la ley, la manera en que dichos
+                    datos son recopilados y el uso que se les da. También se da a conocer, mediante este aviso, la forma
+                    en que el usuario puede limitar el uso de dichos datos y el procedimiento para ejercer los derechos
+                    ARCO.
+                </p>
+
+                <div class="privacy-section">
+                    <h2>I. Responsable de la protección de los datos personales</h2>
+                    <p>
+                        Con fundamento en los artículos 15, 16 y sucesivos de la Ley Federal de Protección de Datos
+                        Personales en Posesión de los Particulares y su reglamento, se hace de su conocimiento que
+                        <strong>EMMAU</strong>, con domicilio ubicado en la calle Simón Bolívar número 192 Int. 1,
+                        colonia Americana, municipio de Guadalajara, Jalisco, C.P. 44150, es responsable de recabar,
+                        usar y proteger los datos personales de nuestros Clientes, en cumplimiento de los principios de
+                        licitud, calidad, consentimiento, información, finalidad, lealtad, proporcionalidad y
+                        responsabilidad, todos ellos dispuestos como principios rectores del manejo de datos personales
+                        de acuerdo con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares,
+                        destinados a generar la confianza en cada uno de nuestros clientes para proporcionar sus datos
+                        personales.
+                    </p>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>II. Identidad y domicilio del encargado del tratamiento de los datos</h2>
+                    <p>
+                        La oficina de Tratamiento de datos personales es el área designada por EMMAU, encargada de la
+                        seguridad y el manejo responsable de sus datos personales, así como atender las solicitudes que
+                        el cliente pueda presentar para ejercer los derechos aquí descritos de acuerdo con el alcance y
+                        los procedimientos ordenados por la legislación aplicable y vigente en los Estados Unidos
+                        Mexicanos.
+                    </p>
+                    <div class="privacy-contact-box">
+                        <p><strong>Contacto:</strong></p>
+                        <p><strong>Correo electrónico:</strong> <a href="mailto:info@emmauconstructora.com.mx"
+                                class="privacy-link">info@emmauconstructora.com.mx</a></p>
+                        <p><strong>Teléfono:</strong> 333 577 3630</p>
+                        <p><strong>Domicilio:</strong> Simón Bolívar #192 Int. 1, Colonia Americana, Guadalajara,
+                            Jalisco, C.P. 44150</p>
+                    </div>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>III. Finalidades primarias del tratamiento de los datos</h2>
+                    <p>
+                        De acuerdo con los art. 40, 41 y 42 del reglamento de la LFPDPPP, sus datos personales serán
+                        utilizados para las siguientes finalidades necesarias para establecer la relación comercial con
+                        EMMAU:
+                    </p>
+                    <ul class="privacy-list">
+                        <li>Registro de clientes en nuestro sistema.</li>
+                        <li>Para establecer las formas de pago de nuestros productos y servicios.</li>
+                        <li>Para elaborar documentos CFDI vía correo electrónico.</li>
+                        <li>Para implementar distintos contratos legales aplicables a las relaciones comerciales con
+                            EMMAU.</li>
+                        <li>Para la aplicación y ejercicio de acciones legales en el incumplimiento de las relaciones
+                            comerciales.</li>
+                        <li>Para evaluar y celebrar convenios de reconocimiento de adeudos, reestructura y
+                            financiamiento.</li>
+                        <li>Para llevar a cabo la gestión y procesos de cobranza.</li>
+                        <li>Envío y recepción de pagos.</li>
+                        <li>Para el reconocimiento de firmas en distintas operaciones comerciales con EMMAU.</li>
+                        <li>Para solicitar referencias bancarias.</li>
+                        <li>Notificarle sobre nuevos productos y servicios.</li>
+                        <li>Para llevar a cabo las comunicaciones necesarias respecto de los servicios que contrate.
+                        </li>
+                        <li>Para atender sus quejas o sugerencias.</li>
+                        <li>Para atender a sus dudas y comentarios.</li>
+                        <li>Elaborar estadísticas de hábito de consumo de servicios.</li>
+                        <li>Evaluación de servicios prestados.</li>
+                        <li>Medir el tráfico en la Página Web y realizar funciones de análisis sobre la misma.</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>IV. Finalidades secundarias del tratamiento de los Datos</h2>
+                    <p>
+                        De manera adicional, utilizaremos su información personal para las siguientes finalidades
+                        secundarias, que no son necesarias para una relación comercial pero que nos ayudan a mantener
+                        cercanía con los clientes, así como promover nuestros productos y servicios:
+                    </p>
+                    <ul class="privacy-list">
+                        <li>Para ofrecer ofertas y/o promociones.</li>
+                        <li>Para brindar apoyo publicitario.</li>
+                        <li>Entrega de obsequios e incentivos.</li>
+                        <li>Establecer alianzas comerciales.</li>
+                        <li>Brindar asesoría en proyectos de construcción.</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>V. Forma de recabar los Datos personales</h2>
+                    <p>La manera en la que EMMAU recaba los Datos Personales son:</p>
+                    <ul class="privacy-list">
+                        <li>De manera personal, al llenar los formatos diseñados para tal efecto.</li>
+                        <li>A través de la página web: <a href="https://www.emmauconstructora.com.mx"
+                                class="privacy-link">www.emmauconstructora.com.mx</a></li>
+                        <li>A través de correo electrónico: <a href="mailto:info@emmauconstructora.com.mx"
+                                class="privacy-link">info@emmauconstructora.com.mx</a></li>
+                        <li>De manera telefónica: 333 577 3630</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>VI. Datos personales recabados</h2>
+                    <p>
+                        Para las finalidades anteriormente señaladas, podemos recabar todos o en parte, los siguientes
+                        datos personales:
+                    </p>
+                    <ul class="privacy-list">
+                        <li>Nombre o razón social.</li>
+                        <li>Datos fiscales.</li>
+                        <li>Domicilio comercial y particular.</li>
+                        <li>Teléfono comercial y particular.</li>
+                        <li>Identificación oficial.</li>
+                        <li>Firma.</li>
+                        <li>Correo electrónico.</li>
+                        <li>Nombre del representante legal.</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>VII. Datos financieros, fiscales o patrimoniales</h2>
+                    <p>Para proporcionar el servicio, se recaban los siguientes datos financieros:</p>
+                    <ul class="privacy-list">
+                        <li>Cuenta bancaria.</li>
+                        <li>CLABE Interbancaria.</li>
+                        <li>Información bancaria.</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>VIII. Datos sensibles</h2>
+                    <p>
+                        Le informamos que EMMAU no recaba datos sensibles de sus clientes o proveedores.
+                    </p>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>IX. Cookies y/o web beacons</h2>
+                    <p>
+                        Le informamos que en nuestros sitios de internet podemos hacer uso de cookies, web beacons y
+                        otras tecnologías de rastreo que nos permiten cumplir con las finalidades informadas en el
+                        presente Aviso de Privacidad.
+                    </p>
+                    <p>
+                        Se entiende por cookies y web beacons, los archivos de datos que se almacenan en el disco duro
+                        del equipo de cómputo o del dispositivo de comunicaciones electrónicas de un usuario al navegar
+                        en un sitio de internet específico, el cual permite intercambiar información de estado entre
+                        dicho sitio y el navegador del usuario. La información de estado puede revelar medios de
+                        identificación de sesión, autenticación o preferencias del usuario, así como cualquier dato
+                        almacenado por el navegador respecto al sitio de internet.
+                    </p>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>X. Consentimiento</h2>
+                    <p>
+                        De acuerdo con lo indicado en el artículo 8 de la Ley, se entenderá que el titular consiente
+                        tácitamente el tratamiento de sus datos, cuando habiéndose puesto a su disposición el presente
+                        Aviso de Privacidad, no manifiesta su oposición al respecto.
+                    </p>
+                    <p>
+                        Así mismo, declara y acepta que cuenta con el consentimiento de aquellos terceros de los cuales
+                        usted proporciona sus datos, en el entendido de que dichos datos se regirán por el presente
+                        Aviso de Privacidad.
+                    </p>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>XI. Transferencia</h2>
+                    <p>
+                        Únicamente transferiremos sus datos personales a terceros, nacionales o extranjeros, que estén
+                        relacionados jurídica o comercialmente con nosotros para cumplir con las finalidades descritas
+                        en el Aviso de Privacidad y tomando en cuenta las excepciones previstas en el artículo 37 de la
+                        Ley, así como a realizar esta transferencia en los términos fijados en su reglamento.
+                    </p>
+                    <p>Podremos transferir sus datos personales conforme a lo siguiente:</p>
+
+                    <h3>Destinatario de los datos personales</h3>
+                    <ul class="privacy-list">
+                        <li>Servicio de Administración Tributaria.</li>
+                        <li>Socios comerciales/filiales.</li>
+                        <li>Notarías Públicas.</li>
+                        <li>Abogados externos/despachos de cobranza.</li>
+                    </ul>
+
+                    <h3>Finalidades de la transferencia</h3>
+                    <ul class="privacy-list">
+                        <li>Para cumplir con la legislación fiscal aplicable.</li>
+                        <li>Para complementar o ampliar la atención, los servicios y los fines comerciales.</li>
+                        <li>Para las investigaciones en Buró de Crédito.</li>
+                        <li>Para la protocolización de los distintos instrumentos notariales derivados de las relaciones
+                            comerciales.</li>
+                        <li>Para las gestiones legales y de cobranza necesarias.</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>XII. Resguardo en el manejo de los datos personales</h2>
+                    <p>
+                        La confidencialidad de los Datos Personales está garantizada y los mismos están protegidos por
+                        medidas de seguridad administrativas, técnicas y físicas, para evitar daño, pérdida, alteración,
+                        destrucción, uso, acceso o divulgación indebida; por ejemplo, los Datos Personales se encuentran
+                        en una base de datos interna, cuya administración es a través de claves de acceso que cambian en
+                        forma periódica y permitido el ingreso sólo a personas autorizadas; además, contamos con
+                        convenios de confidencialidad con el personal que maneja sus datos personales; entre otras
+                        medidas.
+                    </p>
+                    <p>
+                        La obligación de confidencialidad de las personas que participan en el tratamiento de sus datos
+                        personales subsiste aun después de terminada la relación con EMMAU; sin embargo, este no se hará
+                        responsable por el mal uso de los datos personales que pudieran realizar excolaboradores,
+                        aprovechándose de su función o puesto, a manera de beneficio personal o con la finalidad de
+                        dañar a EMMAU.
+                    </p>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>XIII. Limitación o revocación en el uso y divulgación de sus datos</h2>
+                    <p>
+                        En el caso de que por cualquier situación usted requiera limitar el alcance, en todo o en parte,
+                        del uso y/o divulgación de sus datos personales, así como revocar el consentimiento para el
+                        tratamiento de estos, ponemos a su disposición la <strong>SOLICITUD PARA LIMITAR EL USO O
+                            DIVULGACIÓN</strong>, que podrá solicitar en la oficina respectiva de manera presencial o
+                        por medio de correo electrónico.
+                    </p>
+                    <p>
+                        Esta solicitud seguirá el mismo procedimiento empleado para la solicitud de derechos ARCO, el
+                        cual se detalla en el siguiente apartado.
+                    </p>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>XIV. Procedimiento para ejercer derechos ARCO</h2>
+                    <p>
+                        Conforme a la Ley, el titular, por sí o mediante representante legal debidamente acreditado,
+                        podrá ejercer sus derechos de acceso, rectificación, cancelación y oposición directamente en
+                        EMMAU.
+                    </p>
+                    <ul class="privacy-list">
+                        <li><strong>I) Acceso.</strong> Usted podrá solicitar en todo momento conocer qué datos suyos
+                            han sido recabados y conserva el responsable.</li>
+                        <li><strong>II) Rectificación.</strong> En caso de que alguno de sus datos sea inexacto o
+                            incompleto podrá solicitar su corrección, debiendo adjuntar la documentación que acredite
+                            dicha modificación.</li>
+                        <li><strong>III) Cancelación.</strong> Podrá solicitarse en todo momento la cancelación de los
+                            datos; en caso de ser procedente la solicitud, los datos entrarán al período de bloqueo en
+                            el cual no podrán ser tratados de ninguna manera para su posterior supresión.</li>
+                        <li><strong>IV) Oposición.</strong> En todo momento el titular podrá negarse por causa
+                            justificada al tratamiento de sus datos personales.</li>
+                    </ul>
+
+                    <h3>Procedimiento:</h3>
+                    <p>
+                        Pida la Solicitud de Derechos ARCO, en ATENCIÓN DE DATOS PERSONALES o vía correo electrónico
+                        (indicado en el apartado de contacto) para su posterior llenado, identificando con precisión los
+                        datos respecto de los cuales solicite el acceso, rectificación, cancelación u oposición,
+                        anexando alguno de los documentos de identificación que se señalan en la solicitud con el fin de
+                        acreditar su identidad o la personalidad con la que realiza la solicitud.
+                    </p>
+                    <p>
+                        Una vez lleno este formulario deberá entregarse nuevamente al departamento encargado para tal
+                        efecto, agregando una copia de la solicitud completada donde se plasmará la fecha de recepción
+                        correspondiente, misma que servirá como acuse de recibo; podrán adjuntarse aquellos documentos
+                        que sean relevantes para la solicitud en cuestión.
+                    </p>
+                    <p>
+                        Su solicitud será contestada de manera presencial o vía correo electrónico en un término de
+                        veinte días hábiles contados a partir de la fecha de recepción señalada en el acuse de recibo.
+                        Este plazo podrá ampliarse por veinte días adicionales cuando existan causas que lo justifiquen;
+                        esta situación se notificará al titular de acuerdo con lo establecido por el artículo 97 del
+                        Reglamento de la Ley.
+                    </p>
+                    <p>
+                        En caso de que su solicitud sea procedente de conformidad con la Ley y demás normatividad
+                        vigente, se otorgará el acceso, se rectificarán o cancelarán sus datos, se hará efectivo su
+                        derecho de oposición o se tendrá por revocado el consentimiento, dentro de los quince días
+                        siguientes a la fecha en que se dé respuesta a su solicitud. Este plazo podrá ampliarse por
+                        quince días adicionales cuando existan causas que lo justifiquen.
+                    </p>
+                    <p>
+                        Si usted considera que su derecho de protección de datos personales ha sido lesionado por alguna
+                        conducta de nuestro personal o de nuestras actuaciones o respuestas, o presume que en el
+                        tratamiento de sus datos personales existe alguna violación a las disposiciones previstas en la
+                        Ley Federal de Protección de Datos Personales en Posesión de los Particulares, podrá interponer
+                        la queja o denuncia correspondiente ante el INAI; para más información visite: <a
+                            href="https://www.ifai.org.mx" target="_blank" rel="noopener noreferrer"
+                            class="privacy-link">www.ifai.org.mx</a>.
+                    </p>
+                </div>
+
+                <div class="privacy-section">
+                    <h2>XV. Cambios en el aviso de privacidad</h2>
+                    <p>
+                        Nos reservamos el derecho de efectuar en cualquier momento modificaciones o actualizaciones al
+                        presente aviso de privacidad, derivado de novedades legislativas, políticas internas o nuevos
+                        requerimientos para la prestación u ofrecimiento de nuestro servicio. A fin de que todos
+                        nuestros clientes conozcan dichas modificaciones estarán disponibles a través de los siguientes
+                        medios:
+                    </p>
+                    <ul class="privacy-list">
+                        <li><strong>A)</strong> Nuestra página de internet: <a href="https://www.emmauconstructora.com.mx"
+                                class="privacy-link">www.emmauconstructora.com.mx</a></li>
+                        <li><strong>B)</strong> A través de mensajes publicados en nuestras oficinas.</li>
+                    </ul>
+                </div>
+
+                <div class="privacy-consent-box">
+                    Una vez leído y comprendido lo indicado en el presente Aviso de Privacidad de EMMAU doy mi
+                    consentimiento para que mis datos personales sean tratados conforme a los términos y condiciones del
+                    presente instrumento.
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Footer Grid -->
+            <div class="footer-grid">
+                <!-- Col 1: Brand -->
+                <div class="footer-col">
+                    <a href="index.html" class="logo-footer">
+                        <img src="assets/logo_final.png" alt="EMMAU">
+                    </a>
+                    <p class="footer-about-text">
+                        Construimos legados que perduran. Calidad premium y excelencia arquitectónica para proyectos que
+                        transforman el entorno.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/emmauconstructora/" target="_blank" class="social-btn"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/emmauconstructora/" target="_blank" class="social-btn"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@EMMAUConstructora" target="_blank" class="social-btn"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/company/emmauconstructora" target="_blank"
+                            class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Explorar</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="about.html">Nosotros</a></li>
+                        <li><a href="services.html">Servicios</a></li>
+                        <li><a href="projects.html">Portafolio</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Legal -->
+                <div class="footer-col">
+                    <h4>Legales</h4>
+                    <ul class="footer-links">
+                        <li><a href="policies.html">Privacidad</a></li>
+                        <li><a href="terms.html">Términos</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact -->
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact-list">
+                        <li class="footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Simon Bolivar 192 Int 1,<br>Guadalajara, Jal.</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+52 33 2605 1555</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@emmauconstructora.com.mx</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom-bar">
+                <p class="copyright-text">&copy; 2026 EMMAU Constructora. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <!-- Whatsapp Float -->
+    <a href="https://wa.me/523326051555" target="_blank" rel="noopener noreferrer" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+
+</html>
