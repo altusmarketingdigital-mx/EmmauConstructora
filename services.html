@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | EMMAU Constructora</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/logo_final.png" type="image/png">
+    <!-- SEO & Open Graph -->
+    <meta name="description"
+        content="Servicios de construcción integral: Obra civil, infraestructura hospitalaria certificada y remodelaciones de lujo.">
+    <meta property="og:title" content="Servicios | EMMAU Constructora">
+    <meta property="og:description"
+        content="Construcción residencial, comercial y especializada en salud (Hospitales/Clínicas).">
+    <meta property="og:image" content="assets/logo_final.png">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Outfit:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .header-services {
+            background-image: url('assets/solutions_header.jpg');
+        }
+
+        .page-header {
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            margin-top: 0;
+        }
+
+        .page-title {
+            font-size: 3.5rem;
+            color: #fff;
+            position: relative;
+            z-index: 2;
+            margin-bottom: 0.5rem;
+        }
+
+        .breadcrumbs {
+            color: rgba(255, 255, 255, 0.7);
+            position: relative;
+            z-index: 2;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+        }
+
+        /* Alternating Layout Specifics */
+        .svc-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 60vh;
+        }
+
+        .svc-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .svc-content {
+            padding: 80px 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .svc-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: var(--text-gray);
+        }
+
+        .svc-list i {
+            color: var(--gold-primary);
+            font-size: 0.8rem;
+        }
+
+        .bg-light {
+            background-color: var(--gray-bg);
+        }
+
+        @media(max-width: 900px) {
+            .svc-row {
+                grid-template-columns: 1fr;
+            }
+
+            .svc-row:nth-child(even) .svc-img {
+                order: -1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Nav -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo"><img src="assets/logo_final.png" alt="EMMAU Constructora"
+                    class="logo-img"></a>
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">Nosotros</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link active">Servicios</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Portafolio</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="nav-close" id="nav-close"><i class="fas fa-times"></i></div>
+            </nav>
+            <div class="nav-toggle" id="nav-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Header -->
+    <section class="page-header header-services" data-aos="fade-in">
+        <div class="hero-overlay"></div>
+        <div class="text-center">
+            <h1 class="page-title" data-aos="fade-up">Soluciones Integrales</h1>
+            <div class="breadcrumbs" data-aos="fade-up" data-aos-delay="100">
+                <a href="index.html">Inicio</a> <span style="margin:0 10px; color:#D4AF37">/</span>
+                <span>Servicios</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Rows -->
+    <div class="svc-rows-container">
+
+        <!-- Row 1 -->
+        <div class="svc-row">
+            <div class="svc-media" data-aos="fade-right">
+                <img src="assets/remodelacion.jpg" class="svc-img" alt="Remodelación">
+            </div>
+            <div class="svc-content" data-aos="fade-left">
+                <span class="section-label-gold">01. Renovación</span>
+                <h2 class="section-heading" style="font-size: 2.5rem;">Remodelación Residencial</h2>
+                <p class="section-body">Transformamos espacios existentes para maximizar su funcionalidad y estética.
+                    Desde renovaciones de fachada hasta reingeniería de interiores corporativos.</p>
+                <ul class="svc-list">
+                    <li><i class="fas fa-circle"></i> Diseño de Interiores</li>
+                    <li><i class="fas fa-circle"></i> Optimización de Espacios</li>
+                    <li><i class="fas fa-circle"></i> Acabados de Lujo</li>
+                </ul>
+                <a href="contact.html" class="btn btn-outline-gold mt-5" style="align-self: flex-start;">Agendar
+                    Visita</a>
+            </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="svc-row bg-light">
+            <div class="svc-content" data-aos="fade-right">
+                <span class="section-label-gold">02. Construcción</span>
+                <h2 class="section-heading" style="font-size: 2.5rem;">Obra civil</h2>
+                <p class="section-body">Ejecutamos obras nuevas con un control riguroso de calidad. Nuestra experiencia
+                    abarca diversos sectores, garantizando estructuras sólidas y acabados impecables.</p>
+                <ul class="svc-list">
+                    <li><i class="fas fa-circle"></i> Residencial de Alto Nivel</li>
+                    <li><i class="fas fa-circle"></i> Complejos Comerciales y Plazas</li>
+                    <li><i class="fas fa-circle"></i> Infraestructura Pública</li>
+                </ul>
+                <a href="contact.html" class="btn btn-outline-gold mt-5" style="align-self: flex-start;">Cotizar
+                    Proyecto</a>
+            </div>
+            <div class="svc-media" data-aos="fade-left">
+                <img src="assets/construction_civil_work.jpg" class="svc-img" alt="Construcción">
+            </div>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="svc-row">
+            <div class="svc-media" data-aos="fade-right">
+                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2653&auto=format&fit=crop"
+                    class="svc-img" alt="Hospital">
+            </div>
+            <div class="svc-content" data-aos="fade-left">
+                <span class="section-label-gold">03. Salud</span>
+                <h2 class="section-heading" style="font-size: 2.5rem;">Infraestructura Médica</h2>
+                <p class="section-body">Entendemos la criticidad del sector salud. Construimos y adecuamos espacios que
+                    cumplen con las normas sanitarias más estrictas (COFEPRIS). Especialidad en quirófanos y áreas
+                    estériles.</p>
+                <ul class="svc-list">
+                    <li><i class="fas fa-circle"></i> Instalación de Gases Medicinales</li>
+                    <li><i class="fas fa-circle"></i> Pisos Conductivos y Curva Sanitaria</li>
+                    <li><i class="fas fa-circle"></i> Filtración de Aire Especializada</li>
+                </ul>
+                <a href="contact.html" class="btn btn-outline-gold mt-5" style="align-self: flex-start;">Experiencia
+                    Médica</a>
+            </div>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="svc-row bg-light">
+            <div class="svc-content" data-aos="fade-right">
+                <span class="section-label-gold">04. Diseño</span>
+                <h2 class="section-heading" style="font-size: 2.5rem;">Carpintería y Herrería</h2>
+                <p class="section-body">Diseño y fabricación a medida con materiales de alta calidad y atención al
+                    detalle.
+                    Creamos elementos que aportan valor estético y funcional a cada espacio.</p>
+                <ul class="svc-list">
+                    <li><i class="fas fa-circle"></i> Mobiliario a Medida</li>
+                    <li><i class="fas fa-circle"></i> Estructuras Especiales</li>
+                    <li><i class="fas fa-circle"></i> Acabados Arquitectónicos</li>
+                </ul>
+                <a href="contact.html" class="btn btn-outline-gold mt-5" style="align-self: flex-start;">Cotizar
+                    Diseño</a>
+            </div>
+            <div class="svc-media" data-aos="fade-left">
+                <img src="assets/carpentry_v3.jpg" class="svc-img" alt="Carpintería y Herrería">
+            </div>
+        </div>
+
+        <!-- Row 5: Equipamiento Médico -->
+        <div class="svc-row">
+            <div class="svc-media" data-aos="fade-right">
+                <img src="assets/equipamiento_medico.jpg" class="svc-img" alt="Equipamiento Médico">
+            </div>
+            <div class="svc-content" data-aos="fade-left">
+                <span class="section-label-gold">05. Salud Integral</span>
+                <h2 class="section-heading" style="font-size: 2.5rem;">Equipamiento Médico</h2>
+                <p class="section-body">Solución 360° para el sector salud. No solo construimos el hospital, lo equipamos por completo.</p>
+                <ul class="svc-list">
+                    <li><i class="fas fa-circle"></i> Suministro de Equipos</li>
+                    <li><i class="fas fa-circle"></i> Instalación y Puesta en Marcha</li>
+                    <li><i class="fas fa-circle"></i> Adecuación de Áreas Clínicas (Quirófanos, Consultorios)</li>
+                </ul>
+                <a href="contact.html" class="btn btn-outline-gold mt-5" style="align-self: flex-start;">Cotizar Equipamiento</a>
+            </div>
+        </div>
+
+        <!-- Row 6: Gestión y Ejecución -->
+        <div class="svc-row bg-light">
+            <div class="svc-content" data-aos="fade-right">
+                <span class="section-label-gold">06. Administración</span>
+                <h2 class="section-heading" style="font-size: 2.5rem;">Gestión y Ejecución de Obra</h2>
+                <p class="section-body">Administramos tu proyecto integralmente para que tengas la tranquilidad y certeza de que todo marcha según lo planeado en tiempo y presupuesto.</p>
+                <ul class="svc-list">
+                    <li><i class="fas fa-circle"></i> Supervisión de Obra</li>
+                    <li><i class="fas fa-circle"></i> Coordinación de Contratistas</li>
+                    <li><i class="fas fa-circle"></i> Proyectos Llave en Mano</li>
+                </ul>
+                <a href="contact.html" class="btn btn-outline-gold mt-5" style="align-self: flex-start;">Gestionar Proyecto</a>
+            </div>
+            <div class="svc-media" data-aos="fade-left">
+                <img src="assets/construction_civil_work.jpg" class="svc-img" alt="Gestión de Obra">
+            </div>
+        </div>
+
+        <!-- Row 7: Mantenimiento -->
+        <div class="svc-row">
+            <div class="svc-media" data-aos="fade-right">
+                <img src="assets/mantenimiento.jpg" class="svc-img" alt="Mantenimiento">
+            </div>
+            <div class="svc-content" data-aos="fade-left">
+                <span class="section-label-gold">07. Conservación</span>
+                <h2 class="section-heading" style="font-size: 2.5rem;">Mantenimiento</h2>
+                <p class="section-body">Conserva el valor de tu inmueble con servicios preventivos y correctivos ejecutados por profesionales capacitados.</p>
+                <ul class="svc-list">
+                    <li><i class="fas fa-circle"></i> Electricidad y Fontanería</li>
+                    <li><i class="fas fa-circle"></i> Impermeabilización</li>
+                    <li><i class="fas fa-circle"></i> Acabados y Detalles Especiales</li>
+                </ul>
+                <a href="contact.html" class="btn btn-outline-gold mt-5" style="align-self: flex-start;">Agendar Mantenimiento</a>
+            </div>
+        </div>
+
+        <!-- Row 8: Ingeniería y Diseño -->
+        <div class="svc-row bg-light">
+            <div class="svc-content" data-aos="fade-right">
+                <span class="section-label-gold">08. Planificación</span>
+                <h2 class="section-heading" style="font-size: 2.5rem;">Ingeniería y Diseño Arquitectónico</h2>
+                <p class="section-body">La base de todo gran proyecto. Transformamos tus ideas en planos técnicos, modelos 3D y estructuras calculadas al milímetro para garantizar viabilidad y estética.</p>
+                <ul class="svc-list">
+                    <li><i class="fas fa-circle"></i> Anteproyectos y Diseño Conceptual</li>
+                    <li><i class="fas fa-circle"></i> Renders 3D e Hiperrealismo</li>
+                    <li><i class="fas fa-circle"></i> Planos Ejecutivos y Cálculo Estructural</li>
+                </ul>
+                <a href="contact.html" class="btn btn-outline-gold mt-5" style="align-self: flex-start;">Iniciar Diseño</a>
+            </div>
+            <div class="svc-media" data-aos="fade-left">
+                <img src="assets/ingenieria_diseno.jpg" class="svc-img" alt="Ingeniería y Diseño">
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <!-- Footer Luxury -->
+    <footer class="footer-luxury">
+        <div class="container">
+            <!-- Footer Grid -->
+            <div class="footer-grid">
+                <!-- Col 1: Brand -->
+                <div class="footer-col">
+                    <a href="#" class="logo-footer">
+                        <img src="assets/logo_final.png" alt="EMMAU">
+                    </a>
+                    <p class="footer-about-text">
+                        Construimos legados que perduran. Calidad premium y excelencia arquitectónica para proyectos que
+                        transforman el entorno.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/emmauconstructora/" target="_blank" class="social-btn"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/emmauconstructora/" target="_blank" class="social-btn"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@EMMAUConstructora" target="_blank" class="social-btn"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/company/emmauconstructora" target="_blank"
+                            class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Explorar</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="about.html">Nosotros</a></li>
+                        <li><a href="services.html">Servicios</a></li>
+                        <li><a href="projects.html">Portafolio</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Legal -->
+                <div class="footer-col">
+                    <h4>Legales</h4>
+                    <ul class="footer-links">
+                        <li><a href="policies.html">Privacidad</a></li>
+                        <li><a href="terms.html">Términos</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact -->
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact-list">
+                        <li class="footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Simon Bolivar 192 Int 1,<br>Guadalajara, Jal.</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+52 33 2605 1555</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@emmauconstructora.com.mx</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom-bar">
+                <p class="copyright-text">&copy; 2026 EMMAU Constructora. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <!-- Whatsapp Float -->
+    <a href="https://wa.me/523326051555" target="_blank" rel="noopener noreferrer" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+
+</html>

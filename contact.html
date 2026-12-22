@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | EMMAU Constructora</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/logo_final.png" type="image/png">
+    <!-- SEO & Open Graph -->
+    <meta name="description"
+        content="Contacta a EMMAU Constructora. Cotiza tu proyecto de construcción o remodelación en Guadalajara y todo México.">
+    <meta property="og:title" content="Contacto | EMMAU Constructora">
+    <meta property="og:image" content="assets/logo_final.png">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Outfit:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .header-contact {
+            background-image: url('assets/contacto_header.jpg');
+        }
+
+        .page-header {
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            margin-top: 0;
+        }
+
+        .page-title {
+            font-size: 3.5rem;
+            color: #fff;
+            position: relative;
+            z-index: 2;
+            margin-bottom: 0.5rem;
+        }
+
+        .breadcrumbs {
+            color: rgba(255, 255, 255, 0.7);
+            position: relative;
+            z-index: 2;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 50px;
+            margin-top: 50px;
+        }
+
+        .contact-card {
+            background: var(--navy-deep);
+            color: white;
+            padding: 40px;
+        }
+
+        .contact-form-wrap {
+            background: white;
+            padding: 40px;
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .item-row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .item-icon {
+            color: var(--gold-primary);
+            font-size: 1.2rem;
+            margin-top: 5px;
+        }
+
+        .item-text strong {
+            display: block;
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            color: var(--white);
+        }
+
+        .item-text p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+        }
+
+        /* Form inputs */
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            color: var(--navy-deep);
+            font-weight: 700;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            font-family: var(--font-sans);
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        .form-input:focus {
+            border-color: var(--gold-primary);
+        }
+
+        @media(max-width: 900px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Nav -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo"><img src="assets/logo_final.png" alt="EMMAU Constructora"
+                    class="logo-img"></a>
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">Nosotros</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Servicios</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Portafolio</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link active">Contacto</a></li>
+                </ul>
+                <div class="nav-close" id="nav-close"><i class="fas fa-times"></i></div>
+            </nav>
+            <div class="nav-toggle" id="nav-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Header -->
+    <section class="page-header header-contact" data-aos="fade-in">
+        <div class="hero-overlay"></div>
+        <div class="text-center">
+            <h1 class="page-title" data-aos="fade-up">Contacto</h1>
+            <div class="breadcrumbs" data-aos="fade-up" data-aos-delay="100">
+                <a href="index.html">Inicio</a> <span style="margin:0 10px; color:#D4AF37">/</span>
+                <span>Contacto</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- Sidebar -->
+                <div class="contact-card" data-aos="fade-right">
+                    <div class="item-row">
+                        <div class="item-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="item-text">
+                            <strong>Dirección</strong>
+                            <p>Simon Bolivar 192 Int 1,<br>CP 44160, Col. Americana,<br>Guadalajara, Jal.</p>
+                        </div>
+                    </div>
+                    <div class="item-row">
+                        <div class="item-icon"><i class="fas fa-phone"></i></div>
+                        <div class="item-text">
+                            <strong>Teléfono</strong>
+                            <p>+52 33 2605 1555</p>
+                        </div>
+                    </div>
+                    <div class="item-row">
+                        <div class="item-icon"><i class="fas fa-clock"></i></div>
+                        <div class="item-text">
+                            <strong>Horario</strong>
+                            <p>Lunes a Viernes: 9:00 - 18:00<br>Sábados: 9:00 - 14:00</p>
+                        </div>
+                    </div>
+                    <div class="item-row">
+                        <div class="item-icon"><i class="fas fa-envelope"></i></div>
+                        <div class="item-text">
+                            <strong>Correo</strong>
+                            <p>info@emmauconstructora.com.mx<br>laurapatriciacordova@hotmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-5">
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="contact-form-wrap" data-aos="fade-left">
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nombre</label>
+                                <input type="text" name="name" class="form-input" placeholder="Nombre completo" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Teléfono</label>
+                                <input type="tel" name="phone" class="form-input" placeholder="(00) 0000 0000">
+                            </div>
+                        </div>
+                        <div class="form-group mb-4" style="margin-bottom: 20px;">
+                            <label>Correo Electrónico</label>
+                            <input type="email" name="email" class="form-input" placeholder="ejemplo@correo.com" required>
+                        </div>
+                        <div class="form-group mb-4" style="margin-bottom: 20px;">
+                            <label>Mensaje</label>
+                            <textarea name="message" rows="5" class="form-input" placeholder="Cuéntanos sobre tu proyecto..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold" style="width:100%;">Enviar Mensaje</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section" style="padding: 0;">
+        <div style="width: 100%; height: 450px; background: #eee;">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3732.8986877028485!2d-103.35985868507355!3d20.67361138856333!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428b1e4c7713d8d%3A0x67397b91266e7465!2sAv.%20Vallarta%201234%2C%20Americana%2C%2044160%20Guadalajara%2C%20Jal.!5e0!3m2!1sen!2smx!4v1689625345678!5m2!1sen!2smx"
+                width="100%" height="100%" style="border:0; filter: grayscale(100%) invert(10%) contrast(110%);"
+                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer Luxury -->
+    <footer class="footer-luxury">
+        <div class="container">
+            <!-- Footer Grid -->
+            <div class="footer-grid">
+                <!-- Col 1: Brand -->
+                <div class="footer-col">
+                    <a href="#" class="logo-footer">
+                        <img src="assets/logo_final.png" alt="EMMAU">
+                    </a>
+                    <p class="footer-about-text">
+                        Construimos legados que perduran. Calidad premium y excelencia arquitectónica para proyectos que
+                        transforman el entorno.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/emmauconstructora/" target="_blank" class="social-btn"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/emmauconstructora/" target="_blank" class="social-btn"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@EMMAUConstructora" target="_blank" class="social-btn"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/company/emmauconstructora" target="_blank"
+                            class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Explorar</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="about.html">Nosotros</a></li>
+                        <li><a href="services.html">Servicios</a></li>
+                        <li><a href="projects.html">Portafolio</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Legal -->
+                <div class="footer-col">
+                    <h4>Legales</h4>
+                    <ul class="footer-links">
+                        <li><a href="policies.html">Privacidad</a></li>
+                        <li><a href="terms.html">Términos</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact -->
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact-list">
+                        <li class="footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Simon Bolivar 192 Int 1,<br>Guadalajara, Jal.</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+52 33 2605 1555</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@emmauconstructora.com.mx</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom-bar">
+                <p class="copyright-text">&copy; 2026 EMMAU Constructora. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <!-- Whatsapp Float -->
+    <a href="https://wa.me/523326051555" target="_blank" rel="noopener noreferrer" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+
+</html>

@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | EMMAU Constructora</title>
+    <!-- Favicon -->
+    <link rel="icon" href="assets/logo_final.png" type="image/png">
+    <!-- SEO & Open Graph -->
+    <meta name="description"
+        content="Portafolio de proyectos EMMAU: Residencias de lujo, torres corporativas y unidades médicas de alta especialidad.">
+    <meta property="og:title" content="Portafolio | EMMAU Constructora">
+    <meta property="og:description"
+        content="Explora nuestra galería de proyectos recientes en construcción y remodelación.">
+    <meta property="og:image" content="assets/logo_final.png">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Outfit:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .header-projects {
+            background-image: url('assets/nuestro_legado.jpg');
+        }
+
+        .page-header {
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            margin-top: 0;
+        }
+
+        .page-title {
+            font-size: 3.5rem;
+            color: #fff;
+            position: relative;
+            z-index: 2;
+            margin-bottom: 0.5rem;
+        }
+
+        .breadcrumbs {
+            color: rgba(255, 255, 255, 0.7);
+            position: relative;
+            z-index: 2;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 0.8rem;
+        }
+
+        /* Filter Styles */
+        .filter-controls {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background: none;
+            border: none;
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            color: var(--text-gray);
+            padding-bottom: 5px;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            color: var(--navy-deep);
+            border-bottom-color: var(--gold-primary);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Nav -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo"><img src="assets/logo_final.png" alt="EMMAU Constructora"
+                    class="logo-img"></a>
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">Nosotros</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Servicios</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link active">Portafolio</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contacto</a></li>
+                </ul>
+                <div class="nav-close" id="nav-close"><i class="fas fa-times"></i></div>
+            </nav>
+            <div class="nav-toggle" id="nav-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Header -->
+    <section class="page-header header-projects" data-aos="fade-in">
+        <div class="hero-overlay"></div>
+        <div class="text-center">
+            <h1 class="page-title" data-aos="fade-up">Proyectos</h1>
+            <div class="breadcrumbs" data-aos="fade-up" data-aos-delay="100">
+                <a href="index.html">Inicio</a> <span style="margin:0 10px; color:#D4AF37">/</span>
+                <span>Portafolio</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="section">
+        <div class="container">
+
+            <!-- Filters -->
+            <div class="filter-controls" data-aos="fade-up">
+                <button class="filter-btn active">Todo</button>
+                <button class="filter-btn">Residencial</button>
+                <!-- <button class="filter-btn">Comercial</button> -->
+                <!-- <button class="filter-btn">Hospitalario</button> -->
+                <button class="filter-btn">Remodelación</button>
+                <button class="filter-btn">Teatro</button>
+                <button class="filter-btn">Videos</button>
+            </div>
+
+            <!-- Grid using Showcase Style -->
+            <div class="project-showcase" style="height: auto; grid-gap: 30px; margin-top: 30px;">
+
+                <!-- Item 1 - removed (replaced by client images) -->
+
+                <!-- Item 2 -->
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2670&auto=format&fit=crop"
+                        alt="Torre Alpha">
+                    <div class="showcase-info">
+                        <span class="cat">Comercial</span>
+                        <h3>Torre Alpha</h3>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+
+
+                <!-- Item 4 -->
+
+
+                <!-- Item 5 - removed (replaced by client images) -->
+
+                <!-- Item 6 -->
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1555636222-cae831e670b3?q=80&w=2677&auto=format&fit=crop"
+                        alt="Restaurante 180">
+                    <div class="showcase-info">
+                        <span class="cat">Comercial</span>
+                        <h3>Restaurante 180°</h3>
+                    </div>
+                </div>
+
+
+                <!-- New Remodelación Items -->
+                <div class="showcase-item featured" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/remodelacion_1.jpg" alt="Proyecto Remodelación 1">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPÚES Impermeabilización</h3>
+                    </div>
+                </div>
+
+                <div class="showcase-item featured" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/remodelacion_2.jpg" alt="Proyecto Remodelación 2">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPÚES Impermeabilización</h3>
+                    </div>
+                </div>
+
+
+                <!-- Video Item 1: Remodelación IMSS -->
+
+                <!-- TEATRO ITEMS -->
+
+                <div class="showcase-item featured" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/Teatro_1.jpg" alt="Teatro 1">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Remodelación de baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item featured" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/Teatro_2.jpeg" alt="Teatro 2">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/Teatro_3.jpeg" alt="Teatro 3">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/Teatro_4.jpeg" alt="Teatro 4">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item featured" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/Teatro_5.jpeg" alt="Teatro 5">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/Teatro_6.jpeg" alt="Teatro 6">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/Teatro_7.jpeg" alt="Teatro 7">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/Teatro_8.jpeg" alt="Teatro 8">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/Teatro_9.jpeg" alt="Teatro 9">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/Teatro_10.jpeg" alt="Teatro 10">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/Teatro_11.jpeg" alt="Teatro 11">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/Teatro_12.jpeg" alt="Teatro 12">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/Teatro_13.jpeg" alt="Teatro 13">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/Teatro_14.jpeg" alt="Teatro 14">
+                    <div class="showcase-info">
+                        <span class="cat">Teatro</span>
+                        <h3>Remodelación Total de Teatro</h3>
+                    </div>
+                </div>
+
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/remodelacion_gallery_1.jpg" alt="Remodelación 1">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Impermeabilización</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/remodelacion_gallery_2.jpg" alt="Remodelación 2">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>ANTES Remodelación y cambio de piso</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/remodelacion_gallery_3.jpg" alt="Remodelación 3">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Remodelación de baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/remodelacion_gallery_4.jpg" alt="Remodelación 4">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Remodelación de baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/remodelacion_gallery_5.jpg" alt="Remodelación 5">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Remodelación de baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/remodelacion_gallery_6.jpg" alt="Remodelación 6">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Remodelación Total Sala de Juntas</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/remodelacion_gallery_7.jpg" alt="Remodelación 7">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Remodelación y cambio de piso</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/remodelacion_gallery_8.jpg" alt="Remodelación 8">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>ANTES Remodelación escaleras</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/remodelacion_gallery_9.jpg" alt="Remodelación 9">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Remodelación escaleras</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/remodelacion_gallery_10.jpg" alt="Remodelación 10">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Impermeabilización</h3>
+                    </div>
+                </div>
+
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/remodelacion_gallery_12.jpg" alt="Remodelación 12">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Impermeabilización</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/remodelacion_gallery_13.jpg" alt="Remodelación 13">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Impermeabilización</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/remodelacion_gallery_14.jpg" alt="Remodelación 14">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Impermeabilización</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/remodelacion_gallery_15.jpg" alt="Remodelación 15">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Remodelación Baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/remodelacion_gallery_16.jpg" alt="Remodelación 16">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Remodelación baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/remodelacion_gallery_17.jpg" alt="Remodelación 17">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Impermeabilización</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/remodelacion_gallery_18.jpg" alt="Remodelación 18">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Impermeabilización</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/remodelacion_gallery_19.jpg" alt="Remodelación 19">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>ANTES Cambio de instalación eléctrica</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/remodelacion_gallery_20.jpg" alt="Remodelación 20">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>ANTES Remodelación y cambio de piso</h3>
+                    </div>
+                </div>
+
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/remodelacion_gallery_22.jpg" alt="Remodelación 22">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>ANTES Remodelación Pintar cancel</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/remodelacion_gallery_23.jpg" alt="Remodelación 23">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>ANTES Remodelación Pintar cancel</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/remodelacion_gallery_24.jpg" alt="Remodelación 24">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>DESPUÉS Remodelación Pintar cancel</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/alberca_antes_1.jpg" alt="Antes Alberca para Rehabilitación">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>ANTES ALBERCA PARA REHABILITACIÓN</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/alberca_antes_2.jpg" alt="Antes Alberca para Rehabilitación">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>ANTES ALBERCA PARA REHABILITACIÓN</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/alberca_antes_3.jpg" alt="Antes Alberca para Rehabilitación">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>ANTES ALBERCA PARA REHABILITACIÓN</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/alberca_antes_4.jpg" alt="Antes Alberca para Rehabilitación">
+                    <div class="showcase-info">
+                        <span class="cat">Remodelación</span>
+                        <h3>ANTES ALBERCA PARA REHABILITACIÓN</h3>
+                    </div>
+                </div>
+
+                <!-- RESIDENCIAL SECTION (44 ITEMS) -->
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL1.jpeg" alt="Residencial 1">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>Residencial 1</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL2.jpeg" alt="Residencial 2">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL3.jpeg" alt="Residencial 3">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Instalación de Piso</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL4.jpeg" alt="Residencial 4">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Pintura Pared</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL5.jpeg" alt="Residencial 5">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL6.jpeg" alt="Residencial 6">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Pintura Pared</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL7.jpeg" alt="Residencial 7">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL8.jpeg" alt="Residencial 8">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>Residencial 8</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL9.jpeg" alt="Residencial 9">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Local</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL10.jpeg" alt="Residencial 10">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Local</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL11.jpeg" alt="Residencial 11">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>Residencial 11</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL12.jpeg" alt="Residencial 12">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL13.jpeg" alt="Residencial 13">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL14.jpeg" alt="Residencial 14">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL15.jpeg" alt="Residencial 15">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Remodelación Total Cocina</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL16.jpeg" alt="Residencial 16">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>Residencial 16</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL17.jpeg" alt="Residencial 17">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>Residencial 17</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL18.jpeg" alt="Residencial 18">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Remodelación Baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL19.jpeg" alt="Residencial 19">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Remodelación Residencial</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL20.jpeg" alt="Residencial 20">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL21.jpeg" alt="Residencial 21">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Remodelación Baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL22.jpeg" alt="Residencial 22">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Remodelación Baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL23.jpeg" alt="Residencial 23">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Remodelación Residencial</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL24.jpeg" alt="Residencial 24">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Remodelación Baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL25.jpeg" alt="Residencial 25">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Remodelación Baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL26.jpeg" alt="Residencial 26">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Remodelación Baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL27.jpeg" alt="Residencial 27">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL28.jpeg" alt="Residencial 28">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL29.jpeg" alt="Residencial 29">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL30.jpeg" alt="Residencial 30">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL31.jpeg" alt="Residencial 31">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL32.jpeg" alt="Residencial 32">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Pintura Fachada</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL33.jpeg" alt="Residencial 33">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Remodelación Residencial</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL34.jpeg" alt="Residencial 34">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Remodelación Baños</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL35.jpeg" alt="Residencial 35">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>Residencial 35</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL36.jpeg" alt="Residencial 36">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Remodelación Residencial</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL37.jpeg" alt="Residencial 37">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Remodelación Residencial</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL38.jpeg" alt="Residencial 38">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Remodelación Residencial</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL39.jpeg" alt="Residencial 39">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Remodelación Residencial</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL40.jpeg" alt="Residencial 40">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Remodelación Residencial</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL41.jpeg" alt="Residencial 41">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>ANTES Remodelación Residencial</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/residencial/RESIDENCIAL42.jpeg" alt="Residencial 42">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>DESPUÉS Instalación Domo</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="0">
+                    <img src="assets/residencial/RESIDENCIAL43.jpeg" alt="Residencial 43">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>Residencial 43</h3>
+                    </div>
+                </div>
+                <div class="showcase-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/residencial/RESIDENCIAL44.jpeg" alt="Residencial 44">
+                    <div class="showcase-info">
+                        <span class="cat">Residencial</span>
+                        <h3>Residencial 44</h3>
+                    </div>
+                </div>
+
+                <div class="showcase-item video-item featured" style="height: 400px;" data-aos="zoom-in">
+                    <div class="video-wrapper">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/Uc-o3_Fnr7Y"
+                            title="Remodelación IMSS" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="showcase-info">
+                        <span class="cat">Videos</span>
+                        <h3>Remodelación IMSS</h3>
+                    </div>
+                </div>
+
+                <!-- Video Item 2: Remodelación Residencial -->
+                <div class="showcase-item video-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="video-wrapper">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/Vt4QOxyZIi0"
+                            title="Remodelación Residencial" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="showcase-info">
+                        <span class="cat">Videos</span>
+                        <h3>Remodelación Residencial</h3>
+                    </div>
+                </div>
+
+                <!-- Video Item 3: Remodelación Residencial -->
+                <div class="showcase-item video-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="video-wrapper">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/F3KcC2K59pQ"
+                            title="Remodelación Residencial" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="showcase-info">
+                        <span class="cat">Videos</span>
+                        <h3>Remodelación Residencial</h3>
+                    </div>
+                </div>
+
+                <!-- Video Item 4: Remodelación -->
+                <div class="showcase-item video-item" style="height: 400px;" data-aos="zoom-in">
+                    <div class="video-wrapper">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/v6i1t5_XyeI"
+                            title="Remodelación" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="showcase-info">
+                        <span class="cat">Videos</span>
+                        <h3>Remodelación</h3>
+                    </div>
+                </div>
+
+                <!-- Video Item 5: Remodelación ONCONCEEA -->
+                <div class="showcase-item video-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="video-wrapper">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/pYKLpV5vBWw"
+                            title="Remodelación ONCONCEEA" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="showcase-info">
+                        <span class="cat">Videos</span>
+                        <h3>Remodelación ONCONCEEA</h3>
+                    </div>
+                </div>
+
+                <!-- Video Item 6: Remodelación HGR 46 -->
+                <div class="showcase-item video-item" style="height: 400px;" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="video-wrapper">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/usZvacUorvo"
+                            title="Remodelación HGR 46" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="showcase-info">
+                        <span class="cat">Videos</span>
+                        <h3>Remodelación HGR 46</h3>
+                    </div>
+                </div>
+
+                <!-- Video Item 7: Remodelación Teatro Ignacio López Tarzo -->
+                <div class="showcase-item video-item" style="height: 400px;" data-aos="zoom-in">
+                    <div class="video-wrapper">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/96-KBcrLBUc"
+                            title="Remodelación Teatro" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen></iframe>
+                    </div>
+                    <div class="showcase-info">
+                        <span class="cat">Videos</span>
+                        <h3>Remodelación Teatro</h3>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <!-- Footer Luxury -->
+    <footer class="footer-luxury">
+        <div class="container">
+            <!-- Footer Grid -->
+            <div class="footer-grid">
+                <!-- Col 1: Brand -->
+                <div class="footer-col">
+                    <a href="#" class="logo-footer">
+                        <img src="assets/logo_final.png" alt="EMMAU">
+                    </a>
+                    <p class="footer-about-text">
+                        Construimos legados que perduran. Calidad premium y excelencia arquitectónica para proyectos que
+                        transforman el entorno.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/emmauconstructora/" target="_blank" class="social-btn"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/emmauconstructora/" target="_blank" class="social-btn"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.youtube.com/@EMMAUConstructora" target="_blank" class="social-btn"><i
+                                class="fab fa-youtube"></i></a>
+                        <a href="https://www.linkedin.com/company/emmauconstructora" target="_blank"
+                            class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Explorar</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="about.html">Nosotros</a></li>
+                        <li><a href="services.html">Servicios</a></li>
+                        <li><a href="projects.html">Portafolio</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Legal -->
+                <div class="footer-col">
+                    <h4>Legales</h4>
+                    <ul class="footer-links">
+                        <li><a href="policies.html">Privacidad</a></li>
+                        <li><a href="terms.html">Términos</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Contact -->
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul class="footer-contact-list">
+                        <li class="footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Simon Bolivar 192 Int 1,<br>Guadalajara, Jal.</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+52 33 2605 1555</span>
+                        </li>
+                        <li class="footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@emmauconstructora.com.mx</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom-bar">
+                <p class="copyright-text">&copy; 2026 EMMAU Constructora. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="video-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-video-container">
+                <iframe id="modal-iframe" src="" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <!-- Whatsapp Float -->
+    <a href="https://wa.me/523326051555" target="_blank" rel="noopener noreferrer" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+
+</html>
