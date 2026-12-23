@@ -583,4 +583,260 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    /* --- Terms & Conditions Modal Logic --- */
+    const termsLinks = document.querySelectorAll('a[href="terms.html"]');
+    if (termsLinks.length > 0) {
+        const termsContentHTML = `
+            <p>
+                Las presentes reglas y políticas de acceso y uso designadas en lo sucesivo como:
+                <strong>“TÉRMINOS Y CONDICIONES”</strong> son aplicables a la utilización de los contenidos, elementos,
+                productos y/o servicios ofertados por la Persona Moral <strong>“EMMAU, SOCIEDAD ANÓNIMA DE CAPITAL
+                VARIABLE”</strong>, en lo sucesivo denominada como el <strong>“TITULAR”</strong>, por medio del sitio web
+                alojado bajo el siguiente dominio de internet:
+                <a href="https://www.emmauconstructora.com.mx" target="_blank" rel="noopener noreferrer">www.emmauconstructora.com.mx</a>
+                en lo sucesivo denominado: <strong>“SITIO WEB”</strong>.
+            </p>
+            <p>
+                Cualquier persona que en ejercicio de sus derechos y libertades acceda o haga uso de los contenidos,
+                elementos, productos y/o servicios, se denomina en lo sucesivo como el o los <strong>“USUARIOS”</strong>,
+                mismos que estará(n) sujeto(s) a los presentes “TÉRMINOS Y CONDICIONES” incorporadas al presente contrato.
+            </p>
+            <p>
+                En caso de que cualquier “USUARIO” no aceptase los “TÉRMINOS Y CONDICIONES” aquí establecidos, deberá de
+                abstenerse de utilizar el “SITIO WEB”, interactuar, consumir contenidos y/o adquirir para sí o para
+                terceros los productos y/o servicios que en su caso le sean ofertados.
+            </p>
+            <p>
+                Una vez que el o los “USUARIOS” han ingresado y navegado en el “SITIO WEB”, se compromete(n) a cumplir
+                las siguientes <strong>REGLAS Y POLÍTICAS</strong>:
+            </p>
+
+            <h3>I. OBJETO</h3>
+            <p>
+                Los presentes “TÉRMINOS Y CONDICIONES” regulan el acceso y la utilización del “SITIO WEB”,
+                comprendiéndose en ello cualquier tipo de contenido, elementos, productos o servicios que se encuentran a
+                disposición del público en general en la siguiente dirección de internet:
+                <a href="https://www.emmauconstructora.com.mx" target="_blank" rel="noopener noreferrer">www.emmauconstructora.com.mx</a>.
+            </p>
+            <p>
+                El o los “USUARIOS” reconoce(n) que al “TITULAR”, en su calidad de propietario del “SITIO WEB”, le
+                corresponde en exclusiva de forma unilateral la potestad de modificar en cualquier momento y sin previo
+                aviso la presentación, los contenidos, la funcionalidad, los elementos, los productos, los servicios y/o
+                la configuración que pudieran estar contenida en el “SITIO WEB”; en ese sentido, el o los “USUARIOS”
+                reconoce(n) y acepta(n) que el “TITULAR” en cualquier momento podrá interrumpir, desactivar o cancelar
+                cualquiera de los elementos que conforman el “SITIO WEB” e incluso el mecanismo de acceso al mismo.
+            </p>
+            <p>
+                El acceso de el o los “USUARIOS” al “SITIO WEB” sólo establece los derechos y obligaciones sujetas a los
+                presentes “TÉRMINOS Y CONDICIONES”, por lo que no implica otro tipo de relación jurídica entre el
+                “TITULAR” y el o los “USUARIOS”.
+            </p>
+
+            <h3>II. LICENCIA</h3>
+            <p>
+                El contenido de este sitio web no constituye otorgamiento de licencia de uso o derecho de la información
+                mostrada o proporcionada.
+            </p>
+
+            <h3>III. TRANSMISIÓN DE DERECHOS</h3>
+            <p>
+                El o los “USUARIOS” reconoce(n) y acepta(n) que en su calidad de propietario el “TITULAR” podrá
+                administrar o gestionar, transmitir o ceder sus derechos del “SITIO WEB” de forma directa o indirecta a
+                un Tercero; lo cual no implica modificación alguna a los presentes “TÉRMINOS Y CONDICIONES”.
+            </p>
+
+            <h3>IV. REQUISITOS DE USO</h3>
+            <p>
+                El acceso al “SITIO WEB” es gratuito, conlleva por parte de él o los “USUARIOS” un carácter libre,
+                voluntario y sin coacción. Son requisitos indispensables para cumplir por el o los “USUARIOS” asumir el
+                coste de conexión a internet, el contar con un dispositivo de acceso sea este móvil o de escritorio, así
+                como ser mayor de 18 años de edad al momento de su acceso, debido a que el “SITIO WEB” es de acceso y uso
+                exclusivo para personas mayores de edad. Satisfechos ambos requisitos, “EMMAU SOCIEDAD ANÓNIMA DE CAPITAL
+                VARIABLE” no será responsable de los alcances materiales y legales a que haya lugar.
+            </p>
+            <p>
+                El “SITIO WEB” dispone de contenidos, elementos, productos y/o servicios que solo podrán utilizarse con
+                registro previo de el o los “USUARIOS”, quien(es) se compromete(n) a proporcionar información lícita y
+                veraz en los formularios habilitados para tal efecto en el “SITIO WEB” a efecto de tener acceso y
+                disponer de algún contenido, producto o servicio ofertado por el “TITULAR”.
+            </p>
+
+            <h3>V. USUARIOS</h3>
+            <p>
+                La calidad de “USUARIO” la adquiere cualquier usuario de internet que acceda y haga uso del “SITIO WEB”,
+                misma que se tendrá por aceptada desde el momento de su acceso; por lo que ese simple hecho sujeta y
+                vincula a éste a los presentes “TÉRMINOS Y CONDICIONES” así como a sus ulteriores modificaciones. En
+                virtud de ello, es igualmente responsabilidad de el o los “USUARIOS” revisar las actualizaciones a los
+                mismos.
+            </p>
+            <p>
+                La interacción que lleve a cabo el o los “USUARIOS” en el “SITIO WEB”, tales como publicaciones,
+                comentarios y/o peticiones, son responsabilidad única y directa de éstos, realizadas desde su espacio de
+                forma voluntaria, libre y espontánea a modo de opinión personalísima.
+            </p>
+            <p>
+                El o los “USUARIOS” reconoce(n) y acepta(n) utilizar el “SITIO WEB” de conformidad a la forma y para los
+                fines para los que fue diseñado. Queda estrictamente prohibida la utilización de cualquier tipo de
+                software, hardware y/o cualquier herramienta que automatice, modifique, bloquee, altere, destruya o
+                impida la interacción o descarga de los contenidos, elementos, productos y/o servicios proporcionados por
+                el “SITIO WEB”, así como la aplicación de técnicas de ingeniería inversa en cualquiera de sus modalidades.
+            </p>
+            <p>
+                El o los “USUARIOS” serán responsables de utilizar los datos, información, elementos, contenidos,
+                productos y/o servicios ofrecidos por el “SITIO WEB” de manera lícita y sin contravenir lo dispuesto en
+                los presentes “TÉRMINOS Y CONDICIONES”, absteniéndose de realizar cualquier acto u omisión que pueda
+                tener una afectación directa o indirecta a los derechos del “TITULAR” y/o Terceros, que además lleguen a
+                perjudicar o comprometer en modo alguno el funcionamiento del “SITIO WEB”.
+            </p>
+            <p>
+                El o los “USUARIOS” son responsables de notificar de forma inmediata al “TITULAR” sobre cualquier hecho
+                que suponga un uso indebido de la información registrada en dichos formularios, tales como el robo,
+                secuestro o extravío a cuentas y/o contraseñas, así como accesos no autorizados, con el fin de proceder a
+                su inmediata cancelación.
+            </p>
+            <p>
+                El o los “USUARIOS” reconoce(n) y acepta(n) que “EMMAU, SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE” en
+                cualquier momento detenta el derecho de retirar todas aquellas aportaciones y/o comentarios que vulneren la
+                ley, así como la esfera de los derechos humanos que afectan el respeto de la dignidad de la persona, que
+                sean discriminatorios o racistas, atenten contra los derechos comerciales y económicos o bien el prestigio
+                profesional de terceros, o que inciten a alterar el orden público; que a su juicio, no resulten adecuados
+                a los criterios mencionados para su publicación.
+            </p>
+            <p>
+                En este acto el o los “USUARIOS” reconoce(n) y manifiesta(n) al aceptar los “TÉRMINOS Y CONDICIONES” ser
+                mayores de edad y disponer de la capacidad técnica, equipamiento y legal para sujetarse a los mismos;
+                debido a que están debidamente informados y conscientes de que el “SITIO WEB” está dirigido
+                exclusivamente a personas que cuentan con la mayoría de edad.
+            </p>
+
+            <h3>VI. CUENTA Y CONTRASEÑA</h3>
+            <p>
+                En caso de que el usuario desee abrir una cuenta, este es libre de utilizar el correo y contraseña que
+                desee teniendo en cuenta estos factores:
+            </p>
+            <ul>
+                <li><strong>VI.A.</strong> Mantener la confidencialidad de la dirección de cuenta de correo electrónico y contraseña correspondientes;</li>
+                <li><strong>VI.B.</strong> Actualizar y comprobar frecuentemente su contraseña; y</li>
+                <li><strong>VI.C.</strong> Notificar de forma inmediata al sitio web si tiene conocimiento del uso no autorizado de su cuenta o de cualquier vulneración de las medidas de seguridad.</li>
+            </ul>
+
+            <h3>VII. ACCESO Y NAVEGACIÓN DEL SITIO WEB</h3>
+            <p>
+                Cualquier comunicación o material no personal proporcionada a este sitio web será considerada no
+                confidencial y no-propietaria, por lo que “EMMAU, SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE” y/o cualquier
+                empresa o persona asociada podrá utilizarla para los fines que considere convenientes, sin que esto
+                genere compensación alguna.
+            </p>
+            <p>
+                “EMMAU, SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE” tiene derecho de editar o eliminar definitivamente
+                cualquier información, incluyendo la que contenga material y/o expresiones inapropiadas, difamatorias o
+                de carácter sexual implícito o explícito.
+            </p>
+            <p>
+                “EMMAU, SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE” no es responsable de que la información contenida en este
+                sitio web sea completa o precisa.
+            </p>
+
+            <h3>VIII. PRIVACIDAD Y PROTECCIÓN DE DATOS</h3>
+            <p>
+                Los datos personales proporcionados en este sitio web serán tratados de acuerdo con lo que establece
+                nuestro Aviso de Privacidad, el cual podrán consultar en esta página.
+            </p>
+
+            <h3>IX. USO DE COOKIES</h3>
+            <p>
+                En este acto “EMMAU, SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE” manifiesta que el “SITIO WEB” dispone del uso
+                de cookies. Esta tecnología es aplicada para personalizar el contenido, anuncios, ofrecer funciones de
+                redes sociales, analizar el tráfico cibernético, almacenar preferencias, facilitar navegabilidad,
+                amigabilidad, detectar errores, posibles necesidades, mejorar experiencia, contenidos y servicios de
+                mayor calidad para el o los “USUARIOS”.
+            </p>
+            <p>
+                Asimismo, “EMMAU, SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE” declara que los datos e información recolectada
+                en el “SITIO WEB” es compartida con nuestros aliados comerciales de redes sociales, publicidad y análisis
+                web, quienes pueden combinarla con otra información que se haya proporcionado o que se hubiese recopilado
+                a partir del uso del “SITIO WEB”.
+            </p>
+            <p>
+                El o los “USUARIOS” que no permita(n) el uso de las cookies deberá(n) deshabilitar, rechazar, restringir
+                y/o eliminar su función desde su navegador de internet. El procedimiento para realizar cualquiera de
+                estas acciones es variable de un navegador a otro según sus características; consecuentemente, se
+                recomienda atender las instrucciones facilitadas por el desarrollador del navegador. Si el o los
+                “USUARIOS” rechazase(n) de forma total o parcial el uso de las cookies, éste(os) podrá(n) continuar en
+                uso del “SITIO WEB” en la inteligencia de que estarán deshabilitadas alguna(s) de las funciones de este.
+            </p>
+            <p>
+                La actualización de las políticas de uso de cookies estarán implícitas en las propias actualizaciones que
+                el “TITULAR” realice a los presentes “TÉRMINOS Y CONDICIONES”.
+            </p>
+            <p>
+                Invariablemente los datos e información recolectada en el “SITIO WEB” mediante el uso de las cookies
+                será de manera anónima y no será(n) individualizados el o los “USUARIOS”.
+            </p>
+
+            <h3>X. PROPIEDAD INTELECTUAL E INDUSTRIAL</h3>
+            <p>
+                Todas las imágenes, textos, marcas, avisos comerciales, nombres de dominio, diseños, etc., contenidos en
+                este sitio web, son propiedad de “EMMAU, SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE” y está protegida por la
+                legislación mexicana de propiedad industrial e intelectual, así como por los convenios internacionales
+                sobre la materia.
+            </p>
+            <p>
+                Está estrictamente prohibido hacer uso de la información de este sitio web con fines comerciales, de
+                publicidad o cualquiera que le represente un lucro directo o indirecto, así como la modificación total o
+                parcial de la misma.
+            </p>
+
+            <h3>XI. LEGISLACIÓN Y JURISDICCIÓN APLICABLE</h3>
+            <p>
+                “EMMAU, SOCIEDAD ANÓNIMA DE CAPITAL VARIABLE” se reserva el ejercicio de las acciones legales que
+                considere oportunas por la utilización indebida del “SITIO WEB” así como por el incumplimiento de los
+                presentes “TÉRMINOS Y CONDICIONES”.
+            </p>
+        `;
+
+        const termsModalOverlay = document.createElement('div');
+        termsModalOverlay.id = 'terms-modal';
+        termsModalOverlay.className = 'privacy-modal-overlay';
+        termsModalOverlay.setAttribute('role', 'dialog');
+        termsModalOverlay.setAttribute('aria-modal', 'true');
+        termsModalOverlay.setAttribute('aria-labelledby', 'terms-modal-title');
+        termsModalOverlay.innerHTML = `
+            <div class="privacy-modal-dialog">
+                <div class="privacy-modal-header">
+                    <h2 id="terms-modal-title">Términos y Condiciones</h2>
+                    <button type="button" class="privacy-modal-close" aria-label="Cerrar">&times;</button>
+                </div>
+                <div class="privacy-modal-body">${termsContentHTML}</div>
+                <div class="privacy-modal-footer">
+                    <button type="button" class="privacy-modal-btn">Cerrar</button>
+                </div>
+            </div>
+        `;
+        document.body.appendChild(termsModalOverlay);
+
+        const openTermsModal = (e) => {
+            e.preventDefault();
+            termsModalOverlay.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        };
+
+        const closeTermsModal = () => {
+            termsModalOverlay.classList.remove('open');
+            document.body.style.overflow = '';
+        };
+
+        termsLinks.forEach(link => link.addEventListener('click', openTermsModal));
+        termsModalOverlay.querySelector('.privacy-modal-close').addEventListener('click', closeTermsModal);
+        termsModalOverlay.querySelector('.privacy-modal-btn').addEventListener('click', closeTermsModal);
+        termsModalOverlay.addEventListener('click', (e) => {
+            if (e.target === termsModalOverlay) closeTermsModal();
+        });
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && termsModalOverlay.classList.contains('open')) {
+                closeTermsModal();
+            }
+        });
+    }
+
 });
